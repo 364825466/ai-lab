@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Environment & secrets
+.env
+.env.local
+*.pem
+*.key
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+*.swp
+*.swo
+
+# Vector DB / local data
+data/raw/*
+!data/raw/.gitkeep
+data/processed/
+**/chroma_db/
+**/faiss_index/
+**/.cache/
+**/storage/
+
+# Logs & temp
+*.log
+tmp/
+.temp/

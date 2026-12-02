@@ -1,0 +1,18 @@
+AI Lab 项目介绍
+================
+
+ai-lab 是一个个人学习仓库，用来系统练习人工智能相关技术。
+
+主要模块包括：
+1. LLM 基础：学习如何调用大语言模型 API、理解 Token、流式输出等概念。
+2. Prompt Engineering：练习提示词设计、Few-shot 和结构化输出。
+3. Embeddings：学习文本向量化与语义相似度。
+4. RAG：学习检索增强生成，把私有文档变成可问答的知识库。
+5. LangChain：学习用链式抽象组合 Prompt、模型与解析器。
+6. Agents：学习 Tool Calling 与自主决策循环。
+7. LangGraph：学习用状态图编排多步工作流。
+8. MCP：学习模型上下文协议，让工具以标准方式被 Host 发现和调用。
+
+学习建议是按学习路径顺序推进：先打通 API，再学检索，再学框架与智能体。
+
+公共代码放在 shared 目录，示例文档放在 data/samples，个人实验可以写在 notebooks。
